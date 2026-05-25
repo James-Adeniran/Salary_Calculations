@@ -109,12 +109,11 @@ def number_kwarg(**number):
     print(f"My number is: {number['integer']} My other number: {number['integer2']}")
 number_kwarg(integer="2309", integer2="349")
 
-# Functions with Simple Data Analysis
-def calculate_average(numbers):
-    return sum(numbers) / len(numbers)
-numbers = [70, 80, 90, 85]
-avg = calculate_average(numbers)
-print(avg)
+
+def add_number(c, d):
+    return c + d
+result = add_number(6, 2)
+print(result)
 
 # Variables 
 name = "Fred"
@@ -153,23 +152,14 @@ print(cleaned_df)
 # Calculates after-tax salary
 # Returns cleaned dataset
 
-# More Complex (Modular Analytics Pipeline)
-def load_data():
-    return pd.read_csv("sales.csv")
+def test_function(): 
+    print('hello')
+    test=1+2
+    print(test)
+test_function()
 
-def clean_data(df):
-    df = df.dropna()
-    return df
+# Function with Parameters 
+def greet(name):
+    print(f"Welcome to Data Analytics, {name}!")
+greet("Alice")
 
-def analyze_data(df):
-    return df.groupby("Region")["Revenue"].sum()
-
-def main():
-    df = load_data()
-    df = clean_data(df)
-    result = analyze_data(df)
-    print(result)
-
-main()
-
-# This is how production-level analytics scripts are written.
